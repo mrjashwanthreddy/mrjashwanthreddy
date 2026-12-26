@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="Jashwanth Reddy Karumudi, Java Backend Engineer">
+<defs>
+<linearGradient id="bg" x2="1" y2=".25"><stop stop-color="#091426"/><stop offset="1" stop-color="#103343"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#54e6c7"/><stop offset="1" stop-color="#90adff"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#84ceed" opacity=".24"/></pattern>
+</defs>
+<rect width="1200" height="310" rx="24" fill="url(#bg)"/>
+<rect x="818" width="365" height="310" fill="url(#dots)"/>
+<g font-family="DejaVu Sans, sans-serif">
+<path stroke="#62e7cb" stroke-width="4" d="M58 65h44"/>
+<text x="120" y="72" fill="#73e9cf" letter-spacing="4" font-size="18" font-weight="bold">JAVA BACKEND ENGINEER</text>
+<text x="54" y="163" fill="#f5f9ff" font-size="51" letter-spacing="-2" font-weight="bold">Jashwanth Reddy Karumudi</text>
+<text x="58" y="233" fill="#c0d1e5" font-size="26">Payments   ·   Telecom   ·   AI integrations</text>
+</g>
+<g transform="translate(989 155)" stroke="url(#edge)" stroke-width="2.3" stroke-linejoin="round">
+<path transform="translate(0 36)" d="M-125 0 0-67 125 0 0 67Z" fill="#163350"/><path transform="translate(0 0)" d="M-125 0 0-67 125 0 0 67Z" fill="#16435a"/><path transform="translate(0 -36)" d="M-125 0 0-67 125 0 0 67Z" fill="#135566"/>
+<path d="M-74 -36H-30L0-56 30-36H74 M0-56V-13" fill="none" stroke="#9afbe8"/>
+<circle cx="-74" cy="-36" r="7" fill="#83f6da" stroke="#093947"/><circle cx="74" cy="-36" r="7" fill="#83f6da" stroke="#093947"/><circle cx="0" cy="-56" r="7" fill="#83f6da" stroke="#093947"/><circle cx="0" cy="-13" r="7" fill="#83f6da" stroke="#093947"/>
+</g></svg>
