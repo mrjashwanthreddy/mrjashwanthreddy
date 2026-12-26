@@ -1,38 +1,27 @@
-![Jashwanth Reddy Karumudi · Java Backend Engineer](assets/cover.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/lake-night.svg">
+  <img src="assets/lake-day.svg" width="100%" alt="The bridge and skyline across the lake in Hyderabad">
+</picture>
 
-<p align="center"><a href="#selected-projects"><strong>Selected projects</strong></a>　 /　 <a href="#experience">Experience</a>　 /　 <a href="https://www.linkedin.com/in/jashwanth-java-developer/">LinkedIn ↗</a>　 /　 <a href="https://github.com/mrjashwanthreddy?tab=repositories">Repositories ↗</a></p>
+## Hi, I’m Jashwanth
 
-I build Java and Spring Boot services for payments and telecom. Since 2021, I’ve gone from building payment prototypes to leading delivery for a customer-facing telecom module.
+I’m a Java backend engineer based in Hyderabad. I’ve been at **Tata Consultancy Services** since 2021. I started out building Spring Boot prototypes and helping move payment applications to AWS. Today I lead a telecom module and work on the services behind online shopping.
 
-Outside work, I like following data through a system, whether it’s a lap of F1 telemetry arriving over UDP or a shopping cart becoming an order.
+Lately I’ve been thinking about a checkout problem. **If the first request succeeds but the response never arrives, what should happen when the customer tries again?** I’m working through that question in a service order management project.
 
-## Selected projects
+### What I build outside work
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/mrjashwanthreddy/f1-telemetry-app"><img width="100%" src="https://raw.githubusercontent.com/mrjashwanthreddy/f1-telemetry-app/master/docs/cover.svg" alt="Race Engineer"></a><br><br>Trace a lap from UDP packets to live driving feedback. <a href="https://github.com/mrjashwanthreddy/f1-telemetry-app"><strong>Explore ↗</strong></a><br><br></td>
-<td width="50%" valign="top"><a href="https://github.com/mrjashwanthreddy/SpringBootEcommerceApplication"><img width="100%" src="https://raw.githubusercontent.com/mrjashwanthreddy/SpringBootEcommerceApplication/master/docs/cover.svg" alt="Commerce"></a><br><br>Compare checkout in a monolith and a distributed store. <a href="https://github.com/mrjashwanthreddy/SpringBootEcommerceApplication"><strong>Explore ↗</strong></a><br><br></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/mrjashwanthreddy/openai"><img width="100%" src="https://raw.githubusercontent.com/mrjashwanthreddy/openai/main/docs/cover.svg" alt="Spring AI Lab"></a><br><br>Compare plain chat with answers grounded in documents. <a href="https://github.com/mrjashwanthreddy/openai"><strong>Explore ↗</strong></a><br><br></td>
-<td width="50%" valign="top"><a href="https://github.com/mrjashwanthreddy/jashwanthreddy-portfolio"><img width="100%" src="https://raw.githubusercontent.com/mrjashwanthreddy/jashwanthreddy-portfolio/master/docs/cover.svg" alt="Portfolio"></a><br><br>Explore two layouts set against a changing Hyderabad skyline. <a href="https://github.com/mrjashwanthreddy/jashwanthreddy-portfolio"><strong>Explore ↗</strong></a><br><br></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/mrjashwanthreddy/bct"><img width="100%" src="https://raw.githubusercontent.com/mrjashwanthreddy/bct/master/docs/cover.svg" alt="BCT Cricket"></a><br><br>Follow a cricket squad from registration to organizer approval. <a href="https://github.com/mrjashwanthreddy/bct"><strong>Explore ↗</strong></a><br><br></td>
-<td width="50%" valign="top"><a href="https://github.com/mrjashwanthreddy/realtime-chat"><img width="100%" src="https://raw.githubusercontent.com/mrjashwanthreddy/realtime-chat/master/docs/cover.svg" alt="Live Chat"></a><br><br>Watch a STOMP message reach two browser tabs. <a href="https://github.com/mrjashwanthreddy/realtime-chat"><strong>Explore ↗</strong></a><br><br></td>
-</tr>
-</table>
+**[F1 Race Engineer](https://github.com/mrjashwanthreddy/f1-telemetry-app)**  
+My second screen for F1 25. It reads live telemetry from the game so I can compare braking and acceleration through each corner.
 
-## Experience
+**[Spring Boot Commerce](https://github.com/mrjashwanthreddy/SpringBootEcommerceApplication)**  
+I built the same store two ways. Follow an order through a single application, then see what changes when checkout has its own service.
 
-**Tata Consultancy Services** &nbsp; · &nbsp; December 2021 – present
+**[Spring AI Lab](https://github.com/mrjashwanthreddy/openai)**  
+I use this project to try the same prompt with and without retrieved documents, then compare the answers.
 
-| Period | Role & focus |
-| :--- | :--- |
-| Since Aug 2025 | **Java Developer · Telecom modernization**<br>Modernizing legacy services that support online shopping for telecom customers. |
-| Since Jan 2023 | **Module Lead · Consumer services**<br>Leading delivery for a customer-facing module, reviewing code and guiding development decisions. |
-| Dec 2021 – Dec 2022 | **Java Developer · Payments**<br>Built Spring Boot prototypes and helped migrate payment applications to AWS. |
+I also built a [cricket tournament app](https://github.com/mrjashwanthreddy/bct), a [real-time chat room](https://github.com/mrjashwanthreddy/realtime-chat) and [two versions of my portfolio](https://github.com/mrjashwanthreddy/jashwanthreddy-portfolio). The lake above comes from that portfolio.
 
-## Current focus
+---
 
-How should a service respond when a customer submits the same order twice after a timeout? I’m exploring that question in my **Service Order Management System** through API design, retry handling and integration testing.
+[LinkedIn](https://www.linkedin.com/in/jashwanth-java-developer/)　·　[All repositories](https://github.com/mrjashwanthreddy?tab=repositories)
