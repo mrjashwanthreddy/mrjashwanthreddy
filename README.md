@@ -1,60 +1,25 @@
-![Jashwanth Reddy Karumudi — Java Backend Engineer working in payments, telecom and AI integrations](./assets/header.svg)
+![Jashwanth Reddy Karumudi · Java Backend Engineer](assets/cover.svg)
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/jashwanth-java-developer/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
-  <a href="#selected-projects">Selected projects</a> &nbsp; · &nbsp;
-  <a href="#experience">Experience</a> &nbsp; · &nbsp;
-  <a href="https://github.com/mrjashwanthreddy?tab=repositories">All repositories ↗</a>
-</p>
+<p align="center"><a href="#selected-projects"><strong>Selected projects</strong></a>　 /　 <a href="#experience">Experience</a>　 /　 <a href="https://www.linkedin.com/in/jashwanth-java-developer/">LinkedIn ↗</a>　 /　 <a href="https://github.com/mrjashwanthreddy?tab=repositories">Repositories ↗</a></p>
 
-I’ve been building Java services since 2021, starting in payments and moving into telecom as a module lead. My work centers on how services fit together, what happens when a dependency fails, and how teams can change an API safely.
+I build Java and Spring Boot services for payments and telecom. Since 2021, I’ve gone from building payment prototypes to leading delivery for a customer-facing telecom module.
+
+Outside work, I like following data through a system, whether it’s a lap of F1 telemetry arriving over UDP or a shopping cart becoming an order.
 
 ## Selected projects
 
-### [F1 Race Engineer ↗](https://github.com/mrjashwanthreddy/f1-telemetry-app)
-
-**From a racing simulator to a live dashboard.** A Java service decodes binary UDP packets, checks telemetry against alert thresholds and streams updates to a second screen. A voice-enabled race engineer gives feedback during laps and summarizes the session afterward.
-
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### [E-commerce services ↗](https://github.com/mrjashwanthreddy/SpringBootEcommerceApplication)
-
-Compare how a product catalog and an order service handle data. The catalog uses MongoDB and Redis, while orders use PostgreSQL.
-
-`Spring Boot` `PostgreSQL` `Redis`
-
-</td>
-<td width="50%" valign="top">
-
-### [Real-time chat ↗](https://github.com/mrjashwanthreddy/realtime-chat)
-
-Follow a message from one browser to other connected users over a persistent WebSocket connection.
-
-`Java 21` `WebSocket` `STOMP`
-
-</td>
+<td width="50%" valign="top"><a href="https://github.com/mrjashwanthreddy/f1-telemetry-app"><img width="100%" src="https://raw.githubusercontent.com/mrjashwanthreddy/f1-telemetry-app/master/docs/cover.svg" alt="Race Engineer"></a><br><br>Trace a lap from UDP packets to live driving feedback. <a href="https://github.com/mrjashwanthreddy/f1-telemetry-app"><strong>Explore ↗</strong></a><br><br></td>
+<td width="50%" valign="top"><a href="https://github.com/mrjashwanthreddy/SpringBootEcommerceApplication"><img width="100%" src="https://raw.githubusercontent.com/mrjashwanthreddy/SpringBootEcommerceApplication/master/docs/cover.svg" alt="Commerce"></a><br><br>Compare checkout in a monolith and a distributed store. <a href="https://github.com/mrjashwanthreddy/SpringBootEcommerceApplication"><strong>Explore ↗</strong></a><br><br></td>
 </tr>
 <tr>
-<td valign="top">
-
-### [Remote MCP server ↗](https://github.com/mrjashwanthreddy/mcpserverremote)
-
-Explore how a Spring application exposes tools over HTTP, then look at the [client side](https://github.com/mrjashwanthreddy/mcpclient) to see how an application discovers them.
-
-`Spring AI` `MCP` `SSE`
-
-</td>
-<td valign="top">
-
-### [Research assistant ↗](https://github.com/mrjashwanthreddy/research-assistant)
-
-Turn selected text into a summary or a list of topics to explore next, directly from a browser extension.
-
-`Spring Boot` `Gemini` `Chrome`
-
-</td>
+<td width="50%" valign="top"><a href="https://github.com/mrjashwanthreddy/openai"><img width="100%" src="https://raw.githubusercontent.com/mrjashwanthreddy/openai/main/docs/cover.svg" alt="Spring AI Lab"></a><br><br>Compare plain chat with answers grounded in documents. <a href="https://github.com/mrjashwanthreddy/openai"><strong>Explore ↗</strong></a><br><br></td>
+<td width="50%" valign="top"><a href="https://github.com/mrjashwanthreddy/jashwanthreddy-portfolio"><img width="100%" src="https://raw.githubusercontent.com/mrjashwanthreddy/jashwanthreddy-portfolio/master/docs/cover.svg" alt="Portfolio"></a><br><br>Explore two layouts set against a changing Hyderabad skyline. <a href="https://github.com/mrjashwanthreddy/jashwanthreddy-portfolio"><strong>Explore ↗</strong></a><br><br></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/mrjashwanthreddy/bct"><img width="100%" src="https://raw.githubusercontent.com/mrjashwanthreddy/bct/master/docs/cover.svg" alt="BCT Cricket"></a><br><br>Follow a cricket squad from registration to organizer approval. <a href="https://github.com/mrjashwanthreddy/bct"><strong>Explore ↗</strong></a><br><br></td>
+<td width="50%" valign="top"><a href="https://github.com/mrjashwanthreddy/realtime-chat"><img width="100%" src="https://raw.githubusercontent.com/mrjashwanthreddy/realtime-chat/master/docs/cover.svg" alt="Live Chat"></a><br><br>Watch a STOMP message reach two browser tabs. <a href="https://github.com/mrjashwanthreddy/realtime-chat"><strong>Explore ↗</strong></a><br><br></td>
 </tr>
 </table>
 
