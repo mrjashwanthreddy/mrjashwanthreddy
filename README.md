@@ -7,9 +7,9 @@
 
 I’m a Java backend engineer based in Hyderabad. I’ve been at **Tata Consultancy Services** since 2021. I started out building Spring Boot prototypes and helping move payment applications to AWS. Today I lead a telecom module and work on the services behind online shopping.
 
-Lately I’ve been thinking about a checkout problem. **If the first request succeeds but the response never arrives, what should happen when the customer tries again?** I’m working through that question in a service order management project.
+I’m currently designing a service order system. One problem I’m working through is how to handle a retry when the first order went through but the customer never got a confirmation.
 
-### What I build outside work
+### Selected projects
 
 **[F1 Race Engineer](https://github.com/mrjashwanthreddy/f1-telemetry-app)**  
 My second screen for F1 25. It reads live telemetry from the game so I can compare braking and acceleration through each corner.
