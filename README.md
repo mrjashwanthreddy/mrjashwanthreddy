@@ -11,6 +11,10 @@ I’ve been building Java services since 2021, starting in payments and moving i
 
 ## Selected projects
 
+### [F1 Race Engineer ↗](https://github.com/mrjashwanthreddy/f1-telemetry-app)
+
+**From a racing simulator to a live dashboard.** A Java service decodes binary UDP packets, checks telemetry against alert thresholds and streams updates to a second screen. A voice-enabled race engineer gives feedback during laps and summarizes the session afterward.
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -64,6 +68,6 @@ Turn selected text into a summary or a list of topics to explore next, directly 
 | Since Jan 2023 | **Module Lead · Consumer services**<br>Leading delivery for a customer-facing module, reviewing code and guiding development decisions. |
 | Dec 2021 – Dec 2022 | **Java Developer · Payments**<br>Built Spring Boot prototypes and helped migrate payment applications to AWS. |
 
-## Currently building
+## Current focus
 
-I’m designing a **Service Order Management System** around a practical question — if a customer submits the same order twice after a timeout, how should the service respond? I’m working through the API contract, retry behavior and integration tests before implementation.
+How should a service respond when a customer submits the same order twice after a timeout? I’m exploring that question in my **Service Order Management System** through API design, retry handling and integration testing.
